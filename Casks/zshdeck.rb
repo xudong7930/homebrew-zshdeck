@@ -1,11 +1,11 @@
 cask "zshdeck" do
-  version "1.0.0"
-  sha256 "bd2474722563389643a9a739a3715b8291a02598de7d5b9085fa1e587a387385"
+  version "1.0.1"
+  sha256 "ca60e30f5ff7f629a7587e484053916496718162f0d88462393a01f2c022a730"
 
   url "https://github.com/xudong7930/zshdeck/releases/download/v#{version}/ZshDeck-#{version}-arm64.dmg"
   name "ZshDeck"
   desc "GUI manager for oh-my-zsh (visual compiler for ~/.zshrc)"
-  homepage "https://zshdeck.app"
+  homepage "https://zsdongdong.top"
 
   livecheck do
     url :url
